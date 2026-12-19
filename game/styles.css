@@ -1,0 +1,38 @@
+/* SKYWARD RELAY — full-viewport stage, canvas letterboxed by aspect ratio. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #120a24;
+  font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+}
+body {
+  background:
+    radial-gradient(120% 90% at 50% 0%, #3b1d5e 0%, #1c1038 55%, #0b0620 100%);
+}
+#stage {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+}
+#game {
+  display: block;
+  width: min(100vw, calc(100vh * 16 / 9));
+  height: min(100vh, calc(100vw * 9 / 16));
+  background: #1a0f33;
+  box-shadow: 0 0 90px rgba(255, 140, 66, 0.22), 0 0 0 1px rgba(255, 210, 140, 0.14);
+  cursor: crosshair;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+#fallback {
+  color: #ffe9c4;
+  text-align: center;
+  padding: 2rem;
+}
+#fallback h1 { letter-spacing: 0.35em; }
